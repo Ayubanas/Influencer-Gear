@@ -1,0 +1,376 @@
+/* Font Code */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+.poppins {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 1rem;
+}
+body{
+    background-color: #f7f7f4;
+    margin: 0;
+}
+/* Shared Styles */
+.header,.main,.footer{
+    max-width: 1140px;
+    margin: 0 auto;
+}
+.flex{
+    display: flex;
+}
+.grey{
+    color: rgba(58, 58, 58, 1);
+}
+.center{
+    align-items: center;
+}
+
+
+/* Header Section */
+.header{
+    padding: 3rem 0;
+}
+.nav-bar{
+    justify-content: space-between;
+    gap: 2rem;
+    align-items: center;
+}
+.bar{
+    font-size: 1.5rem;
+}
+
+.nav-title{
+    font-size: 1.5rem;
+    font-weight: 800;
+}
+.menu-bar{
+    align-items: center;
+    list-style: none;
+}
+.menu-option{
+    margin-right: 2rem;
+}
+.menu-link{
+    text-decoration: none;
+    color: rgba(58, 58, 58, 1);
+    font-weight: 600;
+}
+.icon{
+    font-size: 1.5rem;
+    margin-right: 2rem;
+}
+
+/* Banner section */
+.banner{
+    align-items: center;
+    text-wrap: wrap;
+    margin: 2rem 0;
+}
+.banner-title{
+    font-size: 3rem;
+    font-weight: 800;
+    margin: 1rem 0;
+}
+.banner-des{
+    margin-bottom: 2rem ;    
+}
+.banner-btn{
+    font-size: 1rem;
+    font-weight: 700;
+    padding: 0.75rem 1.75rem;
+    color: white;
+    background-color: rgba(224, 44, 109, 1);
+    border-radius: 2rem;
+    border: none;
+}
+.banner-image{
+    background: url('../images/Circle-design.svg');
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.shop-logo {
+    margin: 4rem 0;
+    text-align: center;
+}
+.shop-logo img{
+    margin-right: 2rem;
+} 
+
+/* Card Collection Section */
+.popular-title{
+    text-align: center;
+    font-size: 2rem;
+}
+.card-collection{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 1.5rem;
+    padding: 1rem;
+}
+.card{
+    border: none;
+    box-shadow: 1px 3px 5px 3px rgba(0, 0, 0, 0.15);
+    background-color: white;
+    opacity: 100%;
+    border-radius: 1rem;
+}
+.card-content{
+    margin: 1rem;
+}
+.card-img{
+    width: 100%;
+}
+.product-name{
+    color: rgba(24, 25, 31, 1);
+    margin: 1rem 0;
+    font-weight: 600;
+    font-size: 1.75rem;
+}
+.product-price{
+    font-size: 1.5rem;
+    margin: 0.375rem 0;
+    color: rgba(0, 0, 0, 0.87);
+}
+.product-rating{
+    color: rgba(120, 120, 133, 1);
+}
+.fa-star,.fa-star-half-stroke{
+    color: rgba(251, 130, 0, 1);
+    font-size: 0.75rem;
+}
+.product-details{
+    color: rgba(120, 120, 133, 1);
+    font-weight: 800;
+    font-size: 0.75rem;
+}
+
+.see-more{
+    padding: 1rem;
+    text-align: right;
+}
+.see-more-btn {
+    font-weight: 700;
+    font-size: 1.25rem;
+    border: none;
+    color: rgba(224, 44, 109, 0.87);
+}
+
+/* Feature product section */
+.feature-product{
+    margin: 4rem 0;
+    display: grid;
+    grid-template-columns: repeat(2,40% 60%);
+    align-items: center;
+}
+.feature-content{
+    margin-left: 1rem;
+}
+.feature-title{
+    margin: 1rem 0;
+    font-size: 2.5rem;
+    color: rgba(10, 8, 38, 1);
+}
+.feature-des{
+    font-size: 1rem;
+    font-weight: 700;
+    color: rgba(108, 108, 108, 1);
+}
+.feature-btn{
+    background-color: rgba(224, 44, 109, 1);
+    color: white;
+    font-size: 1rem;
+    padding: 0.75rem 1.75rem;
+    border-radius: 1rem;
+    border: none;
+}
+
+/* Footer Section */
+#footer{
+    background-color: rgba(10, 8, 38, 1);
+    text-align: center;
+    padding: 5rem 0;
+    color: white;
+}
+.footer-title{
+    font-size: 1.75rem;
+}
+.contact-app{
+    font-size: 1.75rem;
+}
+.app{
+    margin: 0 0.5rem;
+}
+
+/* Hide content */
+@media screen and (min-width: 576px) {
+    .bar{
+        display: none;
+    }
+    .header{
+        padding: 1rem 2rem;
+    }
+}
+
+/* Tablet Responsive */
+@media screen and (max-width: 768px) {
+    .nav-title{
+        font-size: 1rem;
+    }
+    .menu-bar{
+        font-size: 0.75rem;
+    }
+    .bar,.icon{
+        font-size: 0.75rem;
+    }
+    .banner-title{
+        font-size: 2rem;
+    }
+    .banner-des{
+        font-size: 0.75rem;
+    }
+    .banner-image{
+        background-repeat: no-repeat;
+        background-size: contain;
+        background-position: center;
+    }
+    .banner-image img{
+        max-width: 100%;
+        max-height: 100%;
+    }
+    .shop-logo{
+        margin: auto;
+    }
+    .shop-logo img{
+        margin-right: 1.5rem;
+        width: 7%;
+    }
+    .card-collection{
+        max-width: 100%;
+        grid-template-columns: repeat(2,1fr);
+        gap: 2rem;
+    }
+    .feature-product{
+        grid-template-columns: repeat(2,1fr);
+    
+    }
+    .feature-title{
+        font-size: 1.5rem;
+    }
+    .feature-des{
+        font-size: 0.75rem;
+    }
+    #footer{
+        padding: 2rem;
+    }
+    .footer-title{
+        font-size: 1rem;
+    }
+    .footer-des,.rights{
+        font-size: 0.75rem;
+    }
+    .contact-app{
+    font-size: 1rem;
+}
+}
+
+
+/* Mobile Responsive */
+@media screen and (max-width: 576px) {
+    .header,.main{
+        padding: 0 1rem;
+    }
+    .bar{
+        display: block;
+    }
+    .nav-title,.bar,.icon{
+        font-size: 1.5rem;
+    }
+    .menu-bar,#search{
+        display: none;
+    }
+    .icon{
+        display: block;
+        margin: 0;
+    }
+    .banner{
+        flex-direction: column-reverse;
+    }
+    .banner-content{
+        text-align: center;
+        margin-top: 3rem;
+    }
+    .banner-title{
+        font-size: 2rem;
+    }
+    .banner-des{
+        font-size: 1rem;
+    }
+    .banner-image {
+        background-repeat: no-repeat;
+        background-position: center;
+        background-size: contain;
+    }
+    .banner-image img{
+        max-width: 75%;
+        max-height: 75%;
+        display: block;
+        margin: auto;
+    }
+    .shop-logo{
+        margin: auto;
+        max-width: calc(100% - 20px);
+    }
+    .shop-logo img{
+        margin-right: 1.5rem;
+        margin-bottom: 1rem;
+        width: 15%;
+        height: 15%;
+    }
+    .popular-title{
+        font-size: 1.5rem;
+        padding: 0;
+    }
+    .card-collection{
+        grid-template-columns: repeat(1,1fr);
+        padding: 0;
+        gap: 2rem;
+        margin-bottom: 2rem;
+    }
+    .card{
+        width: 100%;
+        margin: 0 auto;
+        max-width: 100%;
+    }
+    .card-img{
+        width: 100%;
+        max-width: 100%;
+    }
+    .see-more{
+        padding-right: 0;
+    }
+    .feature-product{
+        direction: rtl;
+        width: 100%;
+        text-align: center;
+        max-width: 100%;
+        grid-template-columns: repeat(1,1fr);
+        margin: 0;
+    }
+    .feature-content{
+        order: 1;
+        margin: 0 0 2rem 0;
+    }
+    .feature-image{
+        order: 2;
+    }
+    .feature-img{
+
+        width: 100%;
+        max-width: 100%;
+    }
+    .feature-title{
+        font-size: 1.5rem;
+    }
+}
